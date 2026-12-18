@@ -49,7 +49,7 @@ footer{background:#11110f;color:#c9c4ba;padding:30px 0;font-size:12px}.foot{disp
 <form class="form" onsubmit="sendWhatsApp(event)"><div class="eyebrow">Enquiry form</div><label for="name">Your name</label><input id="name" required placeholder="Enter your name"><label for="phone">Phone number</label><input id="phone" required placeholder="e.g. 07XX XXX XXX"><label for="type">What are you interested in?</label><select id="type"><option>Buying a graduation set</option><option>Hiring a graduation gown</option><option>Institutional / group order</option><option>Other enquiry</option></select><label for="message">Your message</label><textarea id="message" placeholder="Tell us your graduation date, institution, quantity or any other details."></textarea><button class="btn" type="submit">SEND ENQUIRY ON WHATSAPP</button></form></div></section>
 </main>
 <footer><div class="wrap foot"><div><b>GRADWEAR CLOSET</b><br>Quality Worth Celebrating.</div><div>© <span id="year"></span> Gradwear Closet. All rights reserved.</div></div></footer>
-<a class="float" href="https://wa.me/254740376933" target="_blank" rel="noopener">WhatsApp Us</a>
+<a class="float" href="https://wa.me/254762261958" target="_blank" rel="noopener">WhatsApp Us</a>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
 function sendWhatsApp(e){e.preventDefault();const n=document.getElementById('name').value;const p=document.getElementById('phone').value;const t=document.getElementById('type').value;const m=document.getElementById('message').value;const text=`Hello Gradwear Closet, my name is ${n}. My phone number is ${p}. I am interested in: ${t}. Message: ${m}`;window.open('https://wa.me/254740376933?text='+encodeURIComponent(text),'_blank');}
