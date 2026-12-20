@@ -1,25 +1,11 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.gradwearcloset.com/</loc>
-  </url>
-  <url>
-    <loc>https://www.gradwearcloset.com/about.html</loc>
-  </url>
-  <url>
-    <loc>https://www.gradwearcloset.com/closet.html</loc>
-  </url>
-  <url>
-    <loc>https://www.gradwearcloset.com/hire-gown.html</loc>
-  </url>
-  <url>
-    <loc>https://www.gradwearcloset.com/institutions.html</loc>
-  </url>
-  <url>
-    <loc>https://www.gradwearcloset.com/contact.html</loc>
-  </url>
-  <url>
-    <loc>https://www.gradwearcloset.com/merch.html</loc>
-  </url>
+  <url><loc>https://www.gradwearcloset.com/</loc></url>
+  <url><loc>https://www.gradwearcloset.com/about.html</loc></url>
+  <url><loc>https://www.gradwearcloset.com/closet.html</loc></url>
+  <url><loc>https://www.gradwearcloset.com/hire-gown.html</loc></url>
+  <url><loc>https://www.gradwearcloset.com/institutions.html</loc></url>
+  <url><loc>https://www.gradwearcloset.com/contact.html</loc></url>
+  <url><loc>https://www.gradwearcloset.com/merch.html</loc></url>
 </urlset>
