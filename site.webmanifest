@@ -1,7 +1,11 @@
+
 {
+  "id": "/",
   "name": "Gradwear Closet",
   "short_name": "Gradwear",
+  "description": "Gradwear Closet - Quality Gowns Worth Celebrating.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#063b20",
