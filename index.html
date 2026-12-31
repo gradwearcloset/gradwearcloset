@@ -14,21 +14,35 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://www.gradwearcloset.com/#organization",
-  "name": "Gradwear Closet",
-  "url": "https://www.gradwearcloset.com/",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "https://www.gradwearcloset.com/favicon.webp"
-  },
-  "email": "gradwearcloset@gmail.com",
-  "description": "Gradwear Closet supplies quality graduation gowns, academic attire and graduation merchandise in Kenya, serving universities, colleges and schools.",
-  "sameAs": [
-    "https://www.instagram.com/gradwearcloset/",
-    "https://www.facebook.com/gradwearcloset/",
-    "https://www.tiktok.com/@gradwearcloset/",
-    "https://www.youtube.com/@gradwearcloset"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.gradwearcloset.com/#organization",
+      "name": "Gradwear Closet",
+      "url": "https://www.gradwearcloset.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.gradwearcloset.com/favicon.webp"
+      },
+      "email": "gradwearcloset@gmail.com",
+      "description": "Gradwear Closet supplies quality graduation gowns, academic attire and graduation merchandise in Kenya, serving universities, colleges and schools.",
+      "sameAs": [
+        "https://www.instagram.com/gradwearcloset/",
+        "https://www.facebook.com/gradwearcloset/",
+        "https://www.tiktok.com/@gradwearcloset/",
+        "https://www.youtube.com/@gradwearcloset"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.gradwearcloset.com/#website",
+      "name": "Gradwear Closet",
+      "alternateName": "Gradwear Closet Ltd",
+      "url": "https://www.gradwearcloset.com/",
+      "publisher": {
+        "@id": "https://www.gradwearcloset.com/#organization"
+      }
+    }
   ]
 }
 </script>
